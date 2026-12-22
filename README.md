@@ -33,7 +33,7 @@ Rerun the script after adding or removing team PNGs.
 
 - `index.html`, `css/styles.css`, `js/app.js`: the UI.
 - `js/config.js`: franchises, asset types, limits.
-- `js/modules/`: the engine. Layers and per-asset placements (`layers.js`), the signing pad (`pad.js`), rendering and export (`canvas.js`), geometry (`transform.js`), saved settings (`state.js`), the asset manifest (`assets.js`), and the theme from CSC-Web (`theme.js`).
+- `js/modules/`: the engine. Layers and per-asset placements (`layers.js`), the signing pad (`pad.js`), rendering and export (`canvas.js`), geometry (`transform.js`), signature uploads (`signature.js`), shared helpers (`utils.js`), saved settings (`state.js`), the asset manifest (`assets.js`), and the theme from CSC-Web (`theme.js`).
 - `scripts/build_assets.py`: the deploy-time manifest and thumbnails.
 
 CSC-Web's `/stickers` page posts its color scheme (`'light'` or `'dark'`) to the iframe; the site accepts it only from `https://playcsc.com`. The visual system is CSC-Web's [DESIGN.md](https://github.com/csconfederation/CSC-Web/blob/main/DESIGN.md).
