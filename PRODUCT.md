@@ -38,7 +38,7 @@ Turn the franchise art the league's designers make each season into something a 
 ## Evidence on Hand
 
 - Franchise art for 23 franchises in `teams/` (sticker, shadow sticker, season stickers, profile picture, banners, wallpaper; coverage varies per team).
-- Credits: chobits, spidey, ry, Cameron King, Skimix (footer and README).
+- Credits: chobits, spidey, ry, Cameron King, Skimix (footer; the README credits a subset).
 - No usage analytics exist; don't invent numbers.
 
 ## Product Principles
